@@ -62,3 +62,4 @@ Turn on the coverage report from day one and treat it as a to-do list rather tha
 Windows is a trademark of Microsoft Corporation. Codestory Aide is an independent tool and is not affiliated with or endorsed by Microsoft. File formats and behaviour described here reflect the current release and may change between versions.
 
 <!-- m:58e8ffe204 -->
+
